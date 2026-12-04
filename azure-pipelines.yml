@@ -31,7 +31,7 @@ steps:
 
 - task: CopyFiles@2
   inputs:
-    SourceFolder: '$(System.DefaultWorking Directory)'
+    SourceFolder: '$(System.DefaultWorkingDirectory)'
     Contents: '**/target/*.jar'
     TargetFolder: '$(Build. ArtifactStagingDirectory)'
 # Publish Artifacts
